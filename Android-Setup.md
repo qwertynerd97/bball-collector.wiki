@@ -23,11 +23,11 @@
 # Running the project
 * Click the Run arrow along the top of Android Studios
 * On the first time you run, you will need to set up an emulator
- - Click "Create new virtual device"
- - Select the device you wish to emulate
- - Download API 27
- - Select API 27
- - Click "Finish" to launch the emulator
+     - Click "Create new virtual device"
+     - Select the device you wish to emulate
+     - Download API 27
+     - Select API 27
+     - Click "Finish" to launch the emulator
 * Select the emulator you want to launch on
 * Wait for the device to load, and for Baseball Card Collector to launch
 
